@@ -7,5 +7,6 @@ For this assignment, we used a GitHub repository for the class to generate keys 
 Using our Ubuntu virtual machine, we began by accessing the terminal emulator and creating SSH keys as a super user.
 
 ```sudo su``` (elevates the user to a super user)
+
 ```ssh-keygen -t ed25519 -C "your school email here"``` (creates SSH keys with the ed25519 algorithm for the email provided)
 
