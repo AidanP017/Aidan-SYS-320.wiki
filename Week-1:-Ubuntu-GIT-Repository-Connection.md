@@ -36,6 +36,7 @@ Back in the terminal emulator, test your SSH connection to GitHub using the comm
 Now, update the install packages on your system and install Git.
 
 ```apt-get update```
+
 ```apt-get install git```
 
 Then, try to clone your GitHub repository.
@@ -45,6 +46,7 @@ Then, try to clone your GitHub repository.
 Finally, move to and create a file to transfer in the Git directory.
 
 ```cd <name of directory>```
+
 ```echo "Hello" > firstfile.txt```
 
 Commit the file: ```git commit -m "Uploaded test file"```
@@ -52,6 +54,7 @@ Commit the file: ```git commit -m "Uploaded test file"```
 Identify yourself as instructed by Git.
 
 ```git config --global user.email "Your GitHub email here"```
+
 ```git config --global user.name "champuser"```
 
 Added the file to the commit: ```git add .```
@@ -59,6 +62,7 @@ Added the file to the commit: ```git add .```
 Attempt to commit the file again and push the changes.
 
 ```git commit -m "Uploaded test file"```
+
 ```git push```
 
 If done successfully, the file should now be visible in your GitHub repository with the associated information.
