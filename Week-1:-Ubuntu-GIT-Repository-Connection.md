@@ -30,3 +30,37 @@ In GitHub's settings, navigate to Access > SSH and GPG keys. Then add a new SSH 
 
 ![image](https://github.com/user-attachments/assets/410f0c7a-b0d4-472a-9f4a-e517133d1ac6)
 ***
+### Testing the SSH Connection
+Back in the terminal emulator, test your SSH connection to GitHub using the command ```ssh -T git@github.com```. A successful output should indicate that your connection is successfully authenticated.
+
+Now, update the install packages on your system and install Git.
+
+```apt-get update```
+```apt-get install git```
+
+Then, try to clone your GitHub repository.
+
+```git clone <Your repository's SSH link>``` (this should create a folder in your directory with the name of your repository which you can verify by typing ```ls```)
+
+Finally, move to and create a file to transfer in the Git directory.
+
+```cd <name of directory>```
+```echo "Hello" > firstfile.txt```
+
+Commit the file: ```git commit -m "Uploaded test file"```
+
+Identify yourself as instructed by Git.
+
+```git config --global user.email "Your GitHub email here"```
+```git config --global user.name "champuser"```
+
+Added the file to the commit: ```git add .```
+
+Attempt to commit the file again and push the changes.
+
+```git commit -m "Uploaded test file"```
+```git push```
+
+If done successfully, the file should now be visible in your GitHub repository with the associated information.
+
+![image](https://github.com/user-attachments/assets/c852d81e-1e74-43df-b0f6-8198d981d7e7)
