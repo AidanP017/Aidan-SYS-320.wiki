@@ -67,4 +67,4 @@ Attempt to commit the file again and push the changes.
 
 If done successfully, the file should now be visible in your GitHub repository with the associated information.
 
-![image](https://github.com/user-attachments/assets/c852d81e-1e74-43df-b0f6-8198d981d7e7)
+![image](https://github.com/user-attachments/assets/035a35f4-08ab-4146-a213-737e743f9575)
