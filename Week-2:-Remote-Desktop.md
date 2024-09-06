@@ -1,7 +1,7 @@
 ### Purpose
 For this assignment, we set up a Google remote desktop to access from our Ubuntu virtual machine.
 ***
-### Setting Up Google Remote Desktop
+### Setting Up Google Remote Desktop for Ubuntu VM
 First, we set up the Google Remote Desktop to establish the necessary connections.
 
 In the Ubuntu VM, open Google Chrome and sign in to your school account. Then navigate to https://remotedesktop.google.com/headless and download the .deb file for Debian systems.
@@ -30,5 +30,23 @@ Select the default XSession.
 
 ![image](https://github.com/user-attachments/assets/ee6bb755-e4bf-441f-8860-aba7e23fb39c)
 ***
+### Setting Up Google Remote Desktop for Windows VM
+Next we did the same process for our Windows VM.
 
+![image](https://github.com/user-attachments/assets/3448ef6c-24f9-4ec1-980e-d2ef3e3951e1)
 
+With an administrative PowerShell prompt opened on the Windows VM, go through the same steps (Begin > Next > Authorize) from the same link on the host computer and enter the appropriate command for PowerShell. Set a PIN in the process here too.
+
+![image](https://github.com/user-attachments/assets/bffb22db-9e1c-49e9-86f5-2e2d87fb3c66)
+
+![image](https://github.com/user-attachments/assets/15061de5-dba4-4f6a-98e7-af03ead3ea98)
+
+On the host computer, the Windows VM should now be visible in the Remote Access tab.
+
+![image](https://github.com/user-attachments/assets/d9b97bc4-05c5-4995-84ea-59438c348ca8)
+
+Log out of the Windows VM and access the VM from your host computer. You will need to enter your PIN that you created.
+
+![image](https://github.com/user-attachments/assets/5d5ec0b0-f66a-4cdb-b6b8-bea9a8e4544f)
+
+![image](https://github.com/user-attachments/assets/0ffa3406-6a96-426b-9717-192baf7a2167)
