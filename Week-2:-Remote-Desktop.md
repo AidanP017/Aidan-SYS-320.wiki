@@ -49,4 +49,4 @@ Log out of the Windows VM and access the VM from your host computer. You will ne
 
 ![image](https://github.com/user-attachments/assets/5d5ec0b0-f66a-4cdb-b6b8-bea9a8e4544f)
 
-![image](https://github.com/user-attachments/assets/0ffa3406-6a96-426b-9717-192baf7a2167)
+![image](https://github.com/user-attachments/assets/f955487c-f48f-4913-8477-0e038b51cec4)
