@@ -2,7 +2,7 @@
 In this lab, we familiarized ourselves with the Nano text editor and made some quick configurations.
 ***
 # Configuring Nano
-In a terminal on the Ubuntu virtual machine, running the command ```nano ~/.nanorc``` will take you to the configuration file for Nano. It would also be helpful to elevate to a sudo user prior to running the command.
+In a terminal on the Ubuntu virtual machine, running the command ```nano ~/.nanorc``` will take you to the configuration file for Nano. It may also be helpful to elevate to a sudo user prior to running the command.
 
 ![{E2F7674E-F248-4B7D-B6AE-348D9DDD874F}](https://github.com/user-attachments/assets/64705e07-1b1b-4c94-8d36-bf9f4dc3cdfc)
 
