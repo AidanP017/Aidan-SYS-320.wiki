@@ -40,3 +40,5 @@ While here, install **curl** (```sudo apt-get curl```) so you can use it as a wa
 Running the curl command in the same location should return the structure of your server.
 
 ![{D0AB3B6C-845D-429E-85ED-AF8833C17819}](https://github.com/user-attachments/assets/3a5acd3d-f529-4093-b1cb-49af097dcc82)
+***
+# Accessing Apache Logs
