@@ -35,4 +35,7 @@ Running the command ```crontab -l``` should confirm that the task has been added
 ![image](https://github.com/user-attachments/assets/b5aabc1c-99d8-4570-97cd-689b1b2aa9f9)
 
 In addition, the command ```chmod +x userlogs-1.bash``` was executed in case executable permissions needed to be given to the script for cron to be able to execute it when scheduled.
-***
+
+The script should then be executed at the following time which involves sending an email with the following failed login information.
+
+![image](https://github.com/user-attachments/assets/3a9d0ada-7228-40d7-ab08-b91d6baff471)
