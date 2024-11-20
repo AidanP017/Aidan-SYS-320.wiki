@@ -6,5 +6,7 @@ First, we installed Incron by running the command ```apt-get install incron```.
 
 In order to use Incron as a root user, we added **root** to the line in the **/etc/incron.allow** file.
 
-![image](https://github.com/user-attachments/assets/b74f07be-97ca-4dcb-87bb-071e4d6d3d17)
+The command ```incrontab -l``` should output the following.
+
+![image](https://github.com/user-attachments/assets/13957f52-e6c3-486c-a17f-1630fc02fd52)
 ***
