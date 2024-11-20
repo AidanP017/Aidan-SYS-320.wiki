@@ -28,11 +28,11 @@ Using the command ```crontab -e```, we can use Vim or Nano to edit the file for 
 
 In the case of this assignment, the file was modified to run the script **userlogs-1.bash** daily at 4:00 pm.
 
-![image](https://github.com/user-attachments/assets/2e434cb6-89ee-43bf-957b-722c43222150)
+![image](https://github.com/user-attachments/assets/92d1d76c-f93f-4fa7-8212-2add671476cf)
 
 Running the command ```crontab -l``` should confirm that the task has been added successfully.
 
-![image](https://github.com/user-attachments/assets/40c282fa-a26a-481a-bbf5-0a753c065c19)
+![image](https://github.com/user-attachments/assets/b5aabc1c-99d8-4570-97cd-689b1b2aa9f9)
 
 In addition, the command ```chmod +x userlogs-1.bash``` was executed in case executable permissions needed to be given to the script for cron to be able to execute it when scheduled.
 ***
