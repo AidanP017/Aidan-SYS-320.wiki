@@ -1,5 +1,5 @@
 ### Purpose
-For this assignment, we used a GitHub repository for the class to generate keys and upload a file using the Git program on our Windows virtual machine (similar to the Ubuntu exercise).
+For this assignment, we used a GitHub repository for the class to generate keys and upload a file using the Git program on our Windows virtual machine (similar to the [Ubuntu](https://github.com/AidanP017/Aidan-SYS-320/wiki/Week-1:-Ubuntu-GIT-Repository-Connection) exercise).
 ***
 ### Git Installation
 Using our Windows virtual machine, we began by installing Git from its official website (https://git-scm.com/download/win) including Git Bash and other default selections in the installation wizard.
